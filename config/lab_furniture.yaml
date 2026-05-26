@@ -1,0 +1,23 @@
+tables:
+  default:
+    length_m: 1.4
+    depth_m: 0.6
+    height_m: 0.75
+    top_thickness_m: 0.03
+    top_color_rgba: [0.84, 0.76, 0.61, 1.0]
+
+chairs:
+  office_chair:
+    seat_width_m: 0.52
+    seat_depth_m: 0.52
+    seat_height_m: 0.46
+    back_width_m: 0.48
+    back_height_m: 0.55
+    total_height_m: 1.02
+    wheel_base_radius_m: 0.28
+    seat_color_rgba: [0.08, 0.08, 0.09, 1.0]
+    frame_color_rgba: [0.18, 0.18, 0.2, 1.0]
+
+notes:
+  - "Chair parameters are separated for later reuse."
+  - "World files can import these values in future generators or launch scripts."
